@@ -1,0 +1,15 @@
+{
+  "name": "Magic Monitors",
+  "description": "Align and arrange multiple monitors to allow perfect cursor movement across screens",
+  "version": 1,
+  "uuid": "magic-monitors@abhinav-kamatamu.github.io",
+  "shell-version": [
+    "45",
+    "46",
+    "47"
+  ],
+  "url": "https://github.com/Abhinav-Kamatamu/Magic-Monitors",
+  "settings-schema": "org.gnome.shell.extensions.magic-monitors",
+  "session-modes": ["user"],
+  "keyword": ["magic", "monitor", "alignment", "display", "arrangement", "monitors"]
+}
